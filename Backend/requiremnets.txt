@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+google-generativeai
+python-dotenv
+wikipedia
+sentence-transformers
+scikit-learn
+numpy

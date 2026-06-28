@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <title>TruthLens AI</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>TruthLens AI</h1>
+
+    <h3>AI Hallucination Detection System</h3>
+
+    <textarea
+        id="question"
+        placeholder="Ask your question..."
+    ></textarea>
+
+    <button onclick="verifyAnswer()">
+
+        Verify Answer
+
+    </button>
+
+    <div class="result">
+
+        <h2>🤖 AI Answer</h2>
+
+        <p id="answer"></p>
+
+        <h2>📚 Evidence</h2>
+
+        <p id="evidence"></p>
+
+        <h2>Similarity Score</h2>
+
+        <p id="similarity"></p>
+
+        <h2>Verification</h2>
+
+        <p id="status"></p>
+
+    </div>
+
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+
+</html>
